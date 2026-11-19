@@ -86,10 +86,12 @@ export const PayslipModal: React.FC<PayslipModalProps> = ({
         {/* Company Header */}
         <div className="flex flex-col sm:flex-row justify-between items-start border-b border-slate-200 dark:border-slate-800 pb-4 mb-4 gap-3">
           <div>
-            <div className="flex items-center gap-2">
-              <div className="w-7 h-7 rounded bg-[#6D28D9] text-white flex items-center justify-center font-bold text-xs">
-                A
-              </div>
+            <div className="flex items-center gap-2.5">
+              <img
+                src="/logo.png"
+                alt="Company Logo"
+                className="w-8 h-8 rounded-lg object-contain bg-white p-0.5 border border-slate-200 dark:border-slate-700 shrink-0 shadow-xs"
+              />
               <h2 className="text-base font-bold tracking-tight text-slate-900 dark:text-slate-100 uppercase">
                 {COMPANY_INFO.name}
               </h2>

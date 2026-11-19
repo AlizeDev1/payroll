@@ -109,6 +109,26 @@ export const SettingsPage: React.FC = () => {
                 Appears on employee payslips, tax certificates, and statutory government filing sheets.
               </p>
 
+              {/* Brand Logo Display */}
+              <div className="flex items-center gap-4 p-4 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700/80 mb-5">
+                <img
+                  src="/logo.png"
+                  alt="Company Logo"
+                  className="w-16 h-16 rounded-xl object-contain bg-white p-1 border border-slate-200 shadow-xs shrink-0"
+                />
+                <div>
+                  <span className="text-xs font-bold text-slate-900 dark:text-slate-100 block">
+                    Enterprise Payroll Emblem
+                  </span>
+                  <span className="text-[11px] text-slate-500 block">
+                    Primary brand logo used across payslips, ECR files, console header, and reports.
+                  </span>
+                  <span className="inline-flex items-center gap-1 text-[10px] font-bold text-emerald-600 bg-emerald-50 dark:bg-emerald-950/40 px-2 py-0.5 rounded mt-1 border border-emerald-200 dark:border-emerald-800">
+                    Active High-Resolution Asset
+                  </span>
+                </div>
+              </div>
+
               <form onSubmit={handleSaveCompany} className="space-y-4">
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div className="sm:col-span-2">

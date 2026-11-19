@@ -288,9 +288,11 @@ export const Sidebar: React.FC<SidebarProps> = ({
         {/* Brand Header with visual hierarchy */}
         <div className="h-16 flex items-center justify-between px-4 border-b border-[#E5E7EB] dark:border-[#1F2937] shrink-0">
           <div className="flex items-center gap-3 overflow-hidden">
-            <div className="w-8 h-8 rounded-lg bg-[#6D28D9] flex items-center justify-center text-white font-bold tracking-tight shrink-0 shadow-[0_1px_2px_rgba(109,40,217,0.3)]">
-              <span className="text-sm font-black font-heading">A</span>
-            </div>
+            <img
+              src="/logo.png"
+              alt="Alize Payroll Logo"
+              className="w-9 h-9 rounded-lg object-contain shrink-0 shadow-sm bg-white dark:bg-slate-800 p-0.5"
+            />
             {!collapsed && (
               <div className="flex flex-col min-w-0">
                 <span className="text-[13px] font-extrabold tracking-tight text-slate-900 dark:text-slate-100 font-heading leading-tight">

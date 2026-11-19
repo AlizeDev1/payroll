@@ -149,6 +149,11 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenMobile }) => {
           <Menu className="w-5 h-5" />
         </button>
 
+        {/* Mobile Brand Logo */}
+        <div className="lg:hidden flex items-center">
+          <img src="/logo.png" alt="Alize Payroll" className="w-7 h-7 rounded-md object-contain shrink-0" />
+        </div>
+
         {/* Corporate Subsidiary Switcher */}
         <EntitySwitcher />
 
